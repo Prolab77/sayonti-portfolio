@@ -50,6 +50,7 @@ document.querySelector('.modal-close').addEventListener('click',()=>modal.close(
 modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
 document.querySelectorAll('[data-project]').forEach(el=>el.addEventListener('click',()=>openProject('academic',+el.dataset.project)));
 document.querySelectorAll('[data-intern]').forEach(el=>el.addEventListener('click',()=>openProject('internship',+el.dataset.intern)));
+document.querySelectorAll('[data-published]').forEach(el=>el.addEventListener('click',()=>openProject('internship',+el.dataset.published)));
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 const menuButton=document.querySelector('.menu-toggle');
 const nav=document.querySelector('.nav');

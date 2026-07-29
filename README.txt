@@ -36,3 +36,7 @@ DEPLOYMENT CONFIGURATION
 
 CORRECTION APPLIED
 Panchbaria Panchkatia High School is correctly shown as SSC, not HSC.
+
+UPDATE
+- Added a dedicated Published Works section with six selected newsroom stories.
+- Added the new profile photo and prepared three additional portraits in assets for future layouts.
