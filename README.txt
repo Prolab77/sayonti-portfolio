@@ -9,3 +9,6 @@ Structure:
 - documents/: original PDFs
 
 PDFs are no longer embedded automatically on project pages. Visitors can open the original file only when they choose to.
+
+
+Version 2.2: Editorial case-study layout added to all 14 academic and 12 internship project pages. Includes project snapshot, overview, contribution, skills/focus, embedded documentation and previous/next navigation.
